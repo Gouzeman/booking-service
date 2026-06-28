@@ -12,7 +12,7 @@ class AppointmentController extends Controller
     }
 
     // показ страницы создания записи
-    function showStore() {
+    function create() {
         return view('appointment.store');
     }
 
