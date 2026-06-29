@@ -57,6 +57,5 @@ Route::middleware('admin')->group(function () {
 // ========================================
 
 // вывод главной страницы
-Route::get('/', function () {
-    return view('index');
-})->name('main.index');
+Route::view('/', 'index');
+
